@@ -1,0 +1,13 @@
+.env
+*.key
+data/
+results/
+vasp_inputs/
+*.xlsx
+*.joblib
+*.pkl
+POTCAR*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
